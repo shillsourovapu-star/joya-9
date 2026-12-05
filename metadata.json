@@ -1,0 +1,6 @@
+{
+  "name": "ApexBet - Online Sports & Esports Betting",
+  "description": "Premier online gaming platform featuring sportsbook, casino, slots, trading, Aviator, 10-channel Bangladesh payment gateway (bKash/Nagad/Rocket), VIP cashback rewards, zero-loss affiliate partnership, Admin deposit/withdrawal approval center, and site owner profit vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

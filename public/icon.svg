@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1329" />
+      <stop offset="50%" stop-color="#080c14" />
+      <stop offset="100%" stop-color="#022c22" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#ef4444" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="128" fill="url(#bgGrad)" />
+  <circle cx="256" cy="256" r="210" fill="none" stroke="#10b981" stroke-width="8" stroke-dasharray="16 12" opacity="0.4" />
+  
+  <!-- Trophy / Crown Crest -->
+  <path d="M176 160h160v40c0 44.18-35.82 80-80 80s-80-35.82-80-80v-40z" fill="url(#goldGrad)" />
+  <path d="M176 180H128c-8.84 0-16 7.16-16 16 0 35.35 28.65 64 64 64h16v-16h-16c-26.51 0-48-21.49-48-48h48v-16zM336 180h48c8.84 0 16 7.16 16 16 0 35.35-28.65 64-64 64h-16v-16h16c26.51 0 48-21.49 48-48h-48v-16z" fill="url(#goldGrad)" />
+  <path d="M236 280h40v60h-40z" fill="#34d399" />
+  <path d="M206 340h100v24H206z" rx="8" fill="url(#goldGrad)" />
+  
+  <!-- Rocket Flare (Aviator Accents) -->
+  <polygon points="256,110 268,135 244,135" fill="url(#accentGrad)" />
+  <circle cx="256" cy="220" r="16" fill="#080c14" />
+  <circle cx="256" cy="220" r="8" fill="#fbbf24" />
+  
+  <!-- Text Label -->
+  <text x="256" y="420" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-weight="900" font-size="46" letter-spacing="4">APEX BET</text>
+  <text x="256" y="460" text-anchor="middle" fill="#10b981" font-family="sans-serif" font-weight="700" font-size="20" letter-spacing="6">PRO APP</text>
+</svg>

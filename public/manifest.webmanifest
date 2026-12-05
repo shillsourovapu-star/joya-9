@@ -1,0 +1,27 @@
+{
+  "id": "/",
+  "name": "ApeX Bet Pro - Sports & Casino App",
+  "short_name": "ApeX Bet",
+  "description": "Premier online sports betting, live casino, Aviator crash game, and instant bKash/Nagad payments.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080c14",
+  "theme_color": "#080c14",
+  "categories": ["sports", "games", "entertainment"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
